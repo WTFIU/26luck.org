@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>wtfiu | Creative Web Experiments (And whatever I feel like making.)</title>
+  <meta name="description" content="wtfiu is a personal web project featuring creative experiments, fun ideas, and small interactive tools — all built and shared just for exploration and enjoyment.">
+  <link rel="icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="shortcut icon" href="/favicon.ico">
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;600&display=swap');
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Rubik', sans-serif;
+      background: radial-gradient(circle at top, #0a0a0a, #000);
+      color: #fff;
+      min-height: 100vh;
+      display: block;        /* allow scrolling */
+      overflow-x: hidden;    /* prevent horizontal scroll */
+      padding: 2rem;
+      cursor: none;
+    }
+
+    h1 {
+      font-size: 4rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, #ff0080, #00ffff, #ff0080);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: glow 4s linear infinite;
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+
+    @keyframes glow {
+      0% { filter: drop-shadow(0 0 4px #ff00ff); }
+      50% { filter: drop-shadow(0 0 15px #00ffff); }
+      100% { filter: drop-shadow(0 0 4px #ff00ff); }
+    }
+
+    p {
+      font-size: 1.2rem;
+      color: #ccc;
+      margin-top: 1rem;
+      line-height: 1.8;
+      text-align: center;
+    }
+
+    .links {
+      margin: 2rem 0;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+    }
+
+    .links a {
+      text-decoration: none;
+      color: #fff;
+      border: 1px solid #fff3;
+      padding: 0.7rem 1.5rem;
+      border-radius: 30px;
+      transition: 0.3s;
+    }
+
+    .links a:hover {
+      background: linear-gradient(90deg, #ff0080, #00ffff);
+      border-color: transparent;
+      color: #000;
+    }
+
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .cursor {
+      left: 0;
+      top: 0;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      position: fixed;
+      pointer-events: none;
+      background: #fff;
+      mix-blend-mode: difference;
+      transition: transform 0.1s ease-out;
+      z-index: 9999;
+    }
+  </style>
+</head>
+<body>
+  <div class="cursor"></div>
+
+  <h1>w t f i u</h1>
+  <p>Welcome to the edge of logic.</p>
+
+  <!-- Buttons stay above essay -->
+  <div class="links">
+    <a href="https://github.com/wtfiu" target="_blank">GitHub</a>
+    <a href="/projects">Projects</a>
+    <a href="/about">About</a>
+  </div>
+
+  <!-- Essay content -->
+  <main>
+    <section>
+      <p><strong>wtfiu</strong> is a space for creative digital experiments — a small universe where code, art, and imagination collide. Every pixel here has a purpose, every animation is intentional, and every project is built to explore how technology can express creativity. This site evolves constantly, serving as a playground for web concepts, design experiments, and coding ideas that might not fit anywhere else.</p>
+
+      <p>The goal is simple: to build things that make you curious. From glowing gradients and smooth motion to interactive JavaScript utilities, <strong>wtfiu</strong> mixes fun with function. Some projects you’ll find here are purely visual — light trails, color pulses, and playful illusions. Others are tools that help automate or enhance small everyday tasks, made with a sense of experimentation rather than perfection.</p>
+
+      <p>This site is also a learning log — every experiment adds something new, whether it’s mastering CSS animations, exploring APIs, or testing how web performance changes under creative pressure. Each project here started with a single question: “What if…?” That question fuels everything on <strong>wtfiu</strong>.</p>
+
+      <p>Beyond aesthetics, there’s intent: building a place that encourages curiosity, creativity, and discovery. Visitors can expect occasional updates — sometimes a new idea, sometimes a full release, sometimes a hidden concept page. The site’s tone is minimal but alive, glowing with motion and depth while staying simple enough to navigate intuitively.</p>
+
+      <p><strong>wtfiu</strong> is not about trends or clicks — it’s about exploration. It’s a reminder that the web can still be weird, beautiful, and experimental all at once. Every page here exists as an invitation to imagine and to build. Whether you’re here to get inspired, to learn, or to simply watch light move across a dark screen, you’re part of the creative process that keeps this world expanding.</p>
+
+      <p>
+  In addition to experimenting with code and visuals, <strong>wtfiu</strong> is a place to explore ideas that blur the line between technology and art. 
+  Each project here is a reflection of curiosity — an attempt to turn a simple concept into an engaging experience. 
+  Some visitors might see just animations or colors, while others will notice patterns, interactive behaviors, or hidden surprises embedded in the code. 
+  This layered approach encourages repeated visits and exploration, rewarding those who look closely or interact deeply with the site.
+</p>
+
+<p>
+  Collaboration is always welcome. While most projects are solo creations, there’s room for input from other creative minds who want to experiment with web design, scripting, or interactivity. 
+  Feedback helps these experiments evolve and grow, and sometimes sparks entirely new ideas that wouldn’t exist without it. 
+  Whether you’re a coder, designer, or simply someone who enjoys the unexpected, <strong>wtfiu</strong> aims to inspire creativity and curiosity.
+</p>
+
+<p>
+  Finally, <strong>wtfiu</strong> reflects the idea that the web itself is still a canvas — a playground where imagination and logic coexist. 
+  By combining visual aesthetics, interactive tools, and small experiments, the site demonstrates how code can be both functional and expressive. 
+  Every update, no matter how small, adds to the story of exploration that <strong>wtfiu</strong> represents. 
+  Visitors can expect a dynamic experience that evolves with each visit, offering something new to discover or play with every time.
+</p>
+      
+    </section>
+  </main>
+
+  <script>
+    // coolest cursor effect
+    const cursor = document.querySelector('.cursor');
+    if (cursor) {
+      const rect = cursor.getBoundingClientRect();
+      document.addEventListener('mousemove', e => {
+        cursor.style.transform = `translate(${e.clientX + window.scrollX - rect.width / 2}px, ${e.clientY + window.scrollY - rect.height / 2}px)`;
+      });
+    }
+
+    // subtle flicker
+    setInterval(() => {
+      document.body.style.filter = `brightness(${0.95 + Math.random() * 0.1})`;
+    }, 100);
+  </script>
+</body>
+</html>
